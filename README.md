@@ -49,7 +49,7 @@ Each language has one ASR contract, `ethiobench/asr/contracts/amh.yaml` and `tir
 
 A result depends on three things the contracts differ on.
 
-- **Character folds.** Some Amharic letters are written differently for the same sound, so two spellings of one word are both correct. WER-N treats such letters as the same. The Amharic contract declares eight sets, which give 46 folds. Tigrinya declares none, because the same letters write distinct sounds there. Its WER-N equals its WER.
+- **Character folds.** Some Amharic letters are written differently for the same sound, so two spellings of one word are both correct. WER-N treats such letters as the same. The Amharic contract declares eight sets, which give 44 folds. Tigrinya declares none, because the same letters write distinct sounds there. Its WER-N equals its WER.
 - **Numerals.** Amharic references write every number in words. A number a system writes in digits is correct when it matches the number's digit form. Some digit forms were recorded with the reference and checked against the audio. For the other numbers, the parser reads the digit form from the words. Tigrinya instead rewrites number words and digits to one value on both sides. In both languages the parser covers the readings its vocabulary composes, and a reading outside it is scored as written.
 - **Loanwords.** Amharic applies a table of accepted spellings under two profiles. `lenient` folds every spelling a pattern generates. `strict` folds the canonical spelling and the spellings established in edited Ethiopian news text. Both fold whole words only. Both are reported. Tigrinya has no table and applies none.
 

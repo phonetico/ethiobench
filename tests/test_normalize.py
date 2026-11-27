@@ -195,8 +195,11 @@ def test_full_fold_table_ruled_d1(amh):
     mapping = fold_mapping(amh)
     assert mapping["ሃ"] == "ሀ" and mapping["ኃ"] == "ሀ" and mapping["ኺ"] == "ሂ"
     assert mapping["ዓ"] == "አ" and mapping["ዐ"] == "አ"
-    assert mapping["ጐ"] == "ጎ" and mapping["ቈ"] == "ቆ" and mapping["ኰ"] == "ኮ" and mapping["ኈ"] == "ሆ"
+    assert mapping["ጐ"] == "ጎ"
     assert "ጓ" not in mapping and "ዉ" not in mapping
+    # ቈ is read like ቄ, not like ቆ.
+    assert mapping["ቈ"] == "ቄ"
+    assert not {"ኰ", "ኈ"} & set(mapping)
 
 
 def test_tigrinya_spellings_stay_unfolded(amh):

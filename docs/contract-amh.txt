@@ -1,5 +1,5 @@
 ==============================================================================
-  amh.yaml  version 0.9.0
+  amh.yaml  version 0.10.0
 ==============================================================================
 
 ------------------------------------------------------------------------------
@@ -87,7 +87,7 @@ VERBATIM  (2 steps, applied in this order)
       for እ is correct. English um for Amharic እ is wrong.
 
 ------------------------------------------------------------------------------
-WER-N EQUIVALENCE LAYER  (8 sets, 46 folds)
+WER-N EQUIVALENCE LAYER  (8 sets, 44 folds)
 ------------------------------------------------------------------------------
 
   h-series
@@ -117,11 +117,10 @@ WER-N EQUIVALENCE LAYER  (8 sets, 46 folds)
       orders   ጎ  ጐ
       ጐ is written for ጎ, as in ጐረቤት and ጎረቤት. ጓ is not folded.
 
-  labialized-ko-qo-ho
-      members  ቆ ቈ
-      orders   ቆኮሆ  ቈኰኈ
-      EthioBench extends the ጐ rule. ቈ, ኰ and ኈ are written for ቆ, ኮ and ሆ in
-      the same way.
+  labialized-qe
+      members  ቄ ቈ
+      orders   ቄ  ቈ
+      ቈ is read like ቄ, not like ቆ.
 
   s-series
       members  ሰ ሠ
@@ -141,16 +140,16 @@ WER-N EQUIVALENCE LAYER  (8 sets, 46 folds)
       spelling and stays unfolded. ኧ is not folded.
 
 ------------------------------------------------------------------------------
-THE RESOLVED FOLD TABLE  (46 characters change)
+THE RESOLVED FOLD TABLE  (44 characters change)
 ------------------------------------------------------------------------------
    ሃ -> ሀ    ሐ -> ሀ    ሑ -> ሁ    ሒ -> ሂ    ሔ -> ሄ    ሕ -> ህ
    ሖ -> ሆ    ሠ -> ሰ    ሡ -> ሱ    ሢ -> ሲ    ሣ -> ሳ    ሤ -> ሴ
-   ሥ -> ስ    ሦ -> ሶ    ሧ -> ሷ    ቈ -> ቆ    ኀ -> ሀ    ኁ -> ሁ
+   ሥ -> ስ    ሦ -> ሶ    ሧ -> ሷ    ቈ -> ቄ    ኀ -> ሀ    ኁ -> ሁ
    ኂ -> ሂ    ኃ -> ሀ    ኄ -> ሄ    ኅ -> ህ    ኆ -> ሆ    ኇ -> ሇ
-   ኈ -> ሆ    ኰ -> ኮ    ኹ -> ሁ    ኺ -> ሂ    ኼ -> ሄ    ኽ -> ህ
-   ኾ -> ሆ    ዐ -> አ    ዑ -> ኡ    ዒ -> ኢ    ዓ -> አ    ዔ -> ኤ
-   ዕ -> እ    ዖ -> ኦ    ጐ -> ጎ    ፀ -> ጸ    ፁ -> ጹ    ፂ -> ጺ
-   ፃ -> ጻ    ፄ -> ጼ    ፅ -> ጽ    ፆ -> ጾ
+   ኹ -> ሁ    ኺ -> ሂ    ኼ -> ሄ    ኽ -> ህ    ኾ -> ሆ    ዐ -> አ
+   ዑ -> ኡ    ዒ -> ኢ    ዓ -> አ    ዔ -> ኤ    ዕ -> እ    ዖ -> ኦ
+   ጐ -> ጎ    ፀ -> ጸ    ፁ -> ጹ    ፂ -> ጺ    ፃ -> ጻ    ፄ -> ጼ
+   ፅ -> ጽ    ፆ -> ጾ
 
 ------------------------------------------------------------------------------
 FILLER INVENTORY  (version 1.0-provisional)

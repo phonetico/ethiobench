@@ -8,7 +8,7 @@
 # and a result scored while any is pending is marked provisional.
 
 language: amh
-version: 0.9.0
+version: 0.10.0
 
 
 conforms_to:
@@ -170,12 +170,11 @@ wer_n:
       justification: >
         ጐ is written for ጎ, as in ጐረቤት and ጎረቤት. ጓ is not folded.
 
-    - name: labialized-ko-qo-ho
-      members: [ቆ, ቈ]
-      orders: [ቆኮሆ, ቈኰኈ]
+    - name: labialized-qe
+      members: [ቄ, ቈ]
+      orders: [ቄ, ቈ]
       justification: >
-        EthioBench extends the ጐ rule. ቈ, ኰ and ኈ are written for ቆ, ኮ and ሆ in
-        the same way.
+        ቈ is read like ቄ, not like ቆ.
 
     - name: s-series
       members: [ሰ, ሠ]
