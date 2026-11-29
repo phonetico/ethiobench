@@ -174,7 +174,7 @@ wer_n:
       members: [ቄ, ቈ]
       orders: [ቄ, ቈ]
       justification: >
-        ቈ is read like ቄ, not like ቆ.
+        ቈ and ቄ write the same syllable.
 
     - name: s-series
       members: [ሰ, ሠ]

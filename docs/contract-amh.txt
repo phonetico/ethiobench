@@ -120,7 +120,7 @@ WER-N EQUIVALENCE LAYER  (8 sets, 44 folds)
   labialized-qe
       members  ቄ ቈ
       orders   ቄ  ቈ
-      ቈ is read like ቄ, not like ቆ.
+      ቈ and ቄ write the same syllable.
 
   s-series
       members  ሰ ሠ
